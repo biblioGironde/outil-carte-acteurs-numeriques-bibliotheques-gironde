@@ -87,7 +87,8 @@ Colonnes `etiquettes`, `activites_musique`, `services_bibliotheque` et `public` 
 (`inclusion`, `fabrication`, `emi`, `pdn`, `educpop`, `musique`, `microfolie`, `jeuvideo`, `numresp`, `bibliotheque`, `institutionnel`) ou le libellé ;
 les activités musicales aussi (`label`, `diffusion`, `studio`… voir `docs/consigne-ia.md`), ainsi que le vocabulaire
 de l'annuaire du RIM (« Booking / tour », « Cafés-culture »…). Les activités de bibliothèque : `fabrication` (fablab), `mediation`
-(médiation numérique régulière) et `inclusion` (lieu référencé sur la cartographie nationale des lieux d'inclusion numérique).
+(médiation numérique régulière : 10 actions ou plus par an), `ponctuelle` (médiation numérique ponctuelle : 1 à 9 actions par an),
+`inclusion` (lieu référencé sur la cartographie nationale des lieux d'inclusion numérique) et `jeuxvideo` (consoles à disposition du public).
 Séparateur `;` ou `,`, encodage UTF-8 ou celui d'Excel : les deux sont reconnus.
 Un SIRET, un RNA, un courriel ou un site mal formé est ignoré sans bloquer la ligne.
 
@@ -182,7 +183,7 @@ Chaque acteur est un point GeoJSON dont les propriétés sont :
 | `etiquettes` | liste d'identifiants de `data/etiquettes.json` (au moins un) |
 | `domaine_musique` | un domaine, si l'étiquette `musique` est présente |
 | `activites_musique` | liste d'activités (`data/etiquettes.json`), si l'étiquette `musique` est présente |
-| `services_bibliotheque` | « Fabrication », « Médiation numérique régulière », « Inclusion numérique », si l'étiquette `bibliotheque` est présente |
+| `services_bibliotheque` | « Fabrication », « Médiation numérique régulière (10 actions ou plus par an) », « Médiation numérique ponctuelle (1 à 9 actions par an) », « Inclusion numérique », « Jeux vidéo », si l'étiquette `bibliotheque` est présente |
 | `site`, `email`, `telephone` | contacts de la structure |
 | `reseaux`, `public` | listes |
 | `siret`, `rna` | identifiants pour la vérification annuelle |

@@ -114,8 +114,8 @@ test('bibliothèque numérique : services reconnus, ignorés sans l’étiquette
   assert.equal(r.refuses.length, 0, JSON.stringify(r.refuses));
   const [a, b, f] = c.features.map((x) => x.properties);
   assert.deepEqual(a.etiquettes, ['bibliotheque']);
-  assert.deepEqual(a.services_bibliotheque, ['Fabrication (fablab, espace de fabrication numérique)', 'Médiation numérique régulière']);
-  assert.deepEqual(b.services_bibliotheque, ['Médiation numérique régulière', 'Inclusion numérique (lieu référencé sur la cartographie nationale)']);
+  assert.deepEqual(a.services_bibliotheque, ['Fabrication (fablab, espace de fabrication numérique)', 'Médiation numérique régulière (10 actions ou plus par an)']);
+  assert.deepEqual(b.services_bibliotheque, ['Médiation numérique régulière (10 actions ou plus par an)', 'Inclusion numérique (lieu référencé sur la cartographie nationale)']);
   assert.equal(f.services_bibliotheque, undefined);
   const rapport = rapportImport(r, 'x.csv');
   assert.match(rapport, /service de bibliothèque ignoré « inconnu »/);

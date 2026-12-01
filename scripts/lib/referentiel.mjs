@@ -38,7 +38,7 @@ export const CHAMPS = [
   },
   {
     cle: 'services_bibliotheque', libelle: 'Activités numériques de la bibliothèque (étiquette Bibliothèque numérique uniquement)', type: 'checkboxes',
-    aide: 'Médiation régulière : au moins une dizaine d’ateliers par an. Inclusion numérique : lieu référencé sur la cartographie nationale des lieux d’inclusion numérique.',
+    aide: 'Seuil de 10 actions de médiation numérique par an : 10 ou plus = régulière, 1 à 9 = ponctuelle. Inclusion numérique : lieu référencé sur la cartographie nationale des lieux d’inclusion numérique. Jeux vidéo : consoles à disposition du public.',
     options: REFERENTIEL.services_bibliotheque.map((a) => a.libelle),
   },
   {

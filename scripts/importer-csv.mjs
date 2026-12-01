@@ -118,7 +118,10 @@ const indexServices = new Map();
 for (const a of REFERENTIEL.services_bibliotheque) for (const k of [a.id, a.libelle, a.court]) indexServices.set(norm(k), a.libelle);
 for (const [k, id] of [['fablab', 'fabrication'], ['espace de fabrication', 'fabrication'], ['makerspace', 'fabrication'],
   ['mediation', 'mediation'], ['mediation numerique', 'mediation'], ['ateliers numeriques', 'mediation'],
-  ['inclusion', 'inclusion'], ['inclusion numerique', 'inclusion'], ['cartographie nationale', 'inclusion']]) {
+  ['inclusion', 'inclusion'], ['inclusion numerique', 'inclusion'], ['cartographie nationale', 'inclusion'],
+  ['mediation numerique reguliere', 'mediation'], ['reguliere', 'mediation'],
+  ['ponctuelle', 'ponctuelle'], ['mediation ponctuelle', 'ponctuelle'], ['mediation numerique ponctuelle', 'ponctuelle'], ['occasionnelle', 'ponctuelle'],
+  ['jeux video', 'jeuxvideo'], ['jeu video', 'jeuxvideo'], ['consoles', 'jeuxvideo'], ['console', 'jeuxvideo']]) {
   indexServices.set(k, REFERENTIEL.services_bibliotheque.find((a) => a.id === id).libelle);
 }
 // ancienne colonne specialite_musique (fichiers préparés avant 2026-11)

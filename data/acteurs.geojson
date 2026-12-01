@@ -269,7 +269,8 @@
         ],
         "services_bibliotheque": [
           "Fabrication (fablab, espace de fabrication numérique)",
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025). Dispose d’un fablab (espace de fabrication numérique).",
         "adresse": "207 avenue du Général de Gaulle",
@@ -1152,6 +1153,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.361066,
+          44.732195
+        ]
+      },
+      "properties": {
+        "id": "bibliomedia-bibliotheque-de-haux-haux",
+        "nom": "Bibliomédia, bibliothèque de Haux",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "Route du Grand Chemin",
+        "code_postal": "33550",
+        "commune": "Haux",
+        "site": "https://passlecture-cc.bibenligne.fr/",
+        "email": "bibliomedia.mairie@haux33.fr",
+        "telephone": "05 56 23 64 48",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import reste.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.566897,
           44.830777
         ]
@@ -1174,6 +1207,36 @@
         ],
         "date_ajout": "2026-11-27",
         "source": "import bibliotheques-numeriques-gironde.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.15431,
+          44.824851
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-d-eynesse-eynesse",
+        "nom": "Bibliothèque d'Eynesse",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "10 route du Canton",
+        "code_postal": "33220",
+        "commune": "Eynesse",
+        "email": "bibliotheque.eynesse@outlook.com",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
       }
     },
     {
@@ -1253,7 +1316,8 @@
         ],
         "services_bibliotheque": [
           "Fabrication (fablab, espace de fabrication numérique)",
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025). Dispose d’un fablab (espace de fabrication numérique).",
         "adresse": "28-30 rue Eugène Lescourt",
@@ -1274,6 +1338,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.572805,
+          44.873628
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-bordeaux-lac-bordeaux",
+        "nom": "Bibliothèque de Bordeaux Lac",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "place Ginette Neveu",
+        "code_postal": "33300",
+        "commune": "Bordeaux",
+        "site": "https://bibliotheque.bordeaux.fr",
+        "telephone": "05 56 50 97 95",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.937663,
           45.042236
         ]
@@ -1285,6 +1380,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
           "Inclusion numérique (lieu référencé sur la cartographie nationale)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : compréhension du monde numérique, loisirs et créations numériques, parentalité numérique.",
@@ -1303,6 +1399,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.530292,
+          44.755265
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-cadaujac-cadaujac",
+        "nom": "Bibliothèque de Cadaujac",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "45 avenue du Général de Gaulle",
+        "code_postal": "33140",
+        "commune": "Cadaujac",
+        "site": "https://www.biblio-simone.fr/",
+        "email": "bibliotheque@mairie-cadaujac.fr",
+        "telephone": "05 56 23 57 61",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.79899,
           45.027586
         ]
@@ -1314,7 +1442,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "34 rue Victor Hugo",
@@ -1335,6 +1463,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.419817,
+          45.091067
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-cezac-cezac",
+        "nom": "Bibliothèque de Cézac",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "90 rue Germaine Leglu",
+        "code_postal": "33620",
+        "commune": "Cézac",
+        "site": "https://www.reseaubibliothequeslng.fr/",
+        "email": "bibliotheque.cezac@gmail.com",
+        "telephone": "05 57 68 19 68",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.348871,
+          44.773919
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-creon-creon",
+        "nom": "Bibliothèque de Créon",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "1 rue Montesquieu",
+        "code_postal": "33670",
+        "commune": "Créon",
+        "site": "https://passlecture-cc.bibenligne.fr",
+        "email": "bibliotheque@mairie-creon.fr",
+        "telephone": "05 57 34 54 44",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.242925,
           44.871719
         ]
@@ -1346,7 +1538,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025). Gérée par l’association Familles Rurales de Génissac.",
         "adresse": "92 rue de l'ancienne école",
@@ -1366,6 +1558,166 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.542202,
+          44.84409
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-la-bastide-bordeaux",
+        "nom": "Bibliothèque de La Bastide",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "18-22 rue Alexander Fleming",
+        "code_postal": "33100",
+        "commune": "Bordeaux",
+        "site": "https://bibliotheques.bordeaux.fr",
+        "telephone": "05 56 86 15 28",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.311928,
+          44.769578
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-la-sauve-majeure-la-sauve",
+        "nom": "Bibliothèque de La Sauve-Majeure",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "19 rue Saint Jean",
+        "code_postal": "33670",
+        "commune": "La Sauve",
+        "site": "https://passlecture-cc.bibenligne.fr",
+        "email": "bibliothequelasauve@orange.fr",
+        "telephone": "05 56 52 97 41",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.28736,
+          45.086459
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-lapouyade-lapouyade",
+        "nom": "Bibliothèque de Lapouyade",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "41 passage des Fontaines",
+        "code_postal": "33620",
+        "commune": "Lapouyade",
+        "site": "https://lapouyade.jimdofree.com/",
+        "email": "mediatheque@lapouyade.org",
+        "telephone": "05 57 49 42 89",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.342001,
+          45.108224
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-laruscade-laruscade",
+        "nom": "Bibliothèque de Laruscade",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "76 route du Pont de Cotet",
+        "code_postal": "33620",
+        "commune": "Laruscade",
+        "site": "https://www.reseaubibliothequeslng.fr/",
+        "email": "biblio@mairie-laruscade.fr",
+        "telephone": "05 57 68 57 92",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.599485,
+          44.730549
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-leognan-leognan",
+        "nom": "Bibliothèque de Léognan",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "rue du 19 Mars 1962",
+        "code_postal": "33850",
+        "commune": "Léognan",
+        "site": "https://www.biblio-simone.fr/",
+        "email": "bibliotheque@mairie-leognan.fr",
+        "telephone": "05 57 96 01 33",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.792663,
           45.074378
         ]
@@ -1377,6 +1729,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
           "Inclusion numérique (lieu référencé sur la cartographie nationale)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
@@ -1395,6 +1748,101 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.778922,
+          44.844464
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-martignas-sur-jalle-martignas-sur-jalle",
+        "nom": "Bibliothèque de Martignas-sur-Jalle",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "8 allée André Dolange",
+        "code_postal": "33127",
+        "commune": "Martignas-sur-Jalle",
+        "site": "https://bibliotheque.ville-martignas.fr",
+        "email": "bibliotheque@ville-martignas.fr",
+        "telephone": "05 57 97 91 21",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.119303,
+          44.894756
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-saint-christophe-des-bardes-saint-christophe",
+        "nom": "Bibliothèque de Saint-Christophe-des-Bardes",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "4 le Bourg",
+        "code_postal": "33330",
+        "commune": "Saint-Christophe-des-Bardes",
+        "site": "https://bibliotheques.grand-st-emilionnais.org/index",
+        "telephone": "05 57 24 38 32",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.822134,
+          45.150653
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-saint-laurent-medoc-saint-laurent-medoc",
+        "nom": "Bibliothèque de Saint-Laurent-Médoc",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "7 rue du Général de Gaulle",
+        "code_postal": "33112",
+        "commune": "Saint-Laurent-Médoc",
+        "site": "https://www.saintlaurentmedoc.org/loisirs/m%C3%A9diath%C3%",
+        "email": "bibliotheque@saintlaurentmedoc.fr",
+        "telephone": "05 56 59 40 96",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.830975,
           44.936307
         ]
@@ -1406,7 +1854,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "1 place de l'Eglise",
@@ -1427,6 +1875,99 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.150265,
+          44.847539
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-de-vignonet-vignonet",
+        "nom": "Bibliothèque de Vignonet",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "Le Bourg",
+        "code_postal": "33330",
+        "commune": "Vignonet",
+        "site": "https://bibliotheques.grand-st-emilionnais.org/",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.675935,
+          44.873901
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-du-haillan-le-haillan",
+        "nom": "Bibliothèque du Haillan",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "30 rue de Los Heros",
+        "code_postal": "33185",
+        "commune": "Le Haillan",
+        "site": "https://lalubi.lehaillan.fr/",
+        "email": "bibliotheque@ville-lehaillan.fr",
+        "telephone": "05 57 93 11 31",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5788,
+          44.8481
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-du-jardin-public-bordeaux",
+        "nom": "Bibliothèque du Jardin Public",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "Jardin public, cours de Verdun",
+        "code_postal": "33000",
+        "commune": "Bordeaux",
+        "site": "https://bibliotheque.bordeaux.fr",
+        "telephone": "05 56 81 38 91",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import reste.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.54308,
           44.80568
         ]
@@ -1438,7 +1979,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "58 avenue du Maréchal de Lattre de Tassigny",
@@ -1451,6 +1993,37 @@
         ],
         "date_ajout": "2026-11-27",
         "source": "import bibliotheques-numeriques-gironde.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.550768,
+          44.821274
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-flora-tristan-bordeaux",
+        "nom": "Bibliothèque Flora Tristan",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "1 place d'Armagnac",
+        "code_postal": "33800",
+        "commune": "Bordeaux",
+        "site": "https://bibliotheque.bordeaux.fr",
+        "telephone": "05 24 99 60 12",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
       }
     },
     {
@@ -1501,7 +2074,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : compréhension du monde numérique, maîtrise des outils du quotidien.",
         "adresse": "34 Rue Pierre Trébod",
@@ -1520,6 +2094,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.610763,
+          44.83243
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-jean-de-la-ville-de-mirmont-bordeaux",
+        "nom": "Bibliothèque Jean de la Ville de Mirmont",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "place de l'église Saint-Augustin",
+        "code_postal": "33000",
+        "commune": "Bordeaux",
+        "site": "https://bibliotheque.bordeaux.fr",
+        "telephone": "05 24 99 60 30",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.586759,
           44.835117
         ]
@@ -1531,7 +2136,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
         "adresse": "85 Cours Maréchal Juin",
@@ -1542,6 +2148,37 @@
         ],
         "date_ajout": "2026-11-27",
         "source": "import bibliotheques-numeriques-gironde.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.38345,
+          44.979013
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-michel-iturria-la-lande-de-fronsac",
+        "nom": "Bibliothèque Michel Iturria",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "169 route des Templiers",
+        "code_postal": "33240",
+        "commune": "La Lande-de-Fronsac",
+        "site": "https://lalandedefronsac.fr",
+        "email": "bibliotheque@lalandedefronsac.fr",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
       }
     },
     {
@@ -1578,6 +2215,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.480299,
+          44.671552
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-municipale-de-saint-selve-saint-selve",
+        "nom": "Bibliothèque municipale de Saint-Selve",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "place Saint Antoine",
+        "code_postal": "33650",
+        "commune": "Saint-Selve",
+        "site": "https://www.biblio-simone.fr/",
+        "email": "bibliotheque@saintselve.fr",
+        "telephone": "05 57 95 90 82",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.806844,
           44.805329
         ]
@@ -1589,7 +2258,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "avenue du Las",
@@ -1619,7 +2288,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "16 Bis allée des Mimosas",
@@ -1639,6 +2308,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.623503,
+          44.857869
+        ]
+      },
+      "properties": {
+        "id": "bibliotheque-pierre-veilletet-bordeaux",
+        "nom": "Bibliothèque Pierre Veilletet",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "21 rue Domion",
+        "code_postal": "33200",
+        "commune": "Bordeaux",
+        "site": "https://bibliotheque.bordeaux.fr",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.202977,
           44.995376
         ]
@@ -1651,7 +2350,8 @@
         ],
         "services_bibliotheque": [
           "Fabrication (fablab, espace de fabrication numérique)",
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "« Quartier général culturel » installé dans la médiathèque et la Chartreuse du XVIe siècle : espace numérique et rendez-vous numériques réguliers, espace de fabrication, jeux vidéo et réalité virtuelle, ludothèque, salle de spectacle. Accueille aussi le centre socioculturel Portraits de Familles.",
         "adresse": "1 route de Guîtres",
@@ -4112,7 +4812,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "2 allée Clémenceau",
@@ -4299,6 +5000,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.086378,
+          44.692493
+        ]
+      },
+      "properties": {
+        "id": "la-graineterie-mediatheque-de-sauveterre-de-guyenne-sauveter",
+        "nom": "La Graineterie, médiathèque de Sauveterre-de-Guyenne",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "28 place de la République",
+        "code_postal": "33540",
+        "commune": "Sauveterre-de-Guyenne",
+        "site": "https://ruralesdelentre2mers.reseaubibli.fr/",
+        "email": "bibliotheque@sauveterre-de-guyenne.fr",
+        "telephone": "05 56 71 88 35",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.566205,
           44.830626
         ]
@@ -4406,7 +5139,8 @@
         ],
         "services_bibliotheque": [
           "Fabrication (fablab, espace de fabrication numérique)",
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025). Dispose d’un fablab (espace de fabrication numérique) au sein du réseau des bibliothèques de la CdC du Sud Gironde.",
         "adresse": "33 rue Maubec",
@@ -5212,6 +5946,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.504105,
+          44.815709
+        ]
+      },
+      "properties": {
+        "id": "ludo-mediatheque-de-bouliac-bouliac",
+        "nom": "Ludo-médiathèque de Bouliac",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "rue du Bourg",
+        "code_postal": "33270",
+        "commune": "Bouliac",
+        "site": "https://Ludomediatheque@ville-bouliac.fr",
+        "email": "ludomediatheque@ville-bouliac.fr",
+        "telephone": "05 56 94 64 10",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.616109,
           44.882062
         ]
@@ -5223,7 +5989,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Fabrication (fablab, espace de fabrication numérique)"
+          "Fabrication (fablab, espace de fabrication numérique)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique. Dispose d’un fablab (espace de fabrication numérique).",
         "adresse": "6 rue du Carros",
@@ -5254,7 +6021,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "allée Mozart",
@@ -5274,6 +6042,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.07823,
+          44.978173
+        ]
+      },
+      "properties": {
+        "id": "ludo-mediatheque-de-lacanau-ville-lacanau",
+        "nom": "Ludo-médiathèque de Lacanau Ville",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "8 avenue de la Libération",
+        "code_postal": "33680",
+        "commune": "Lacanau",
+        "site": "http://ludomediatheque.lacanau.fr",
+        "email": "ludo-mediatheque@lacanau.fr",
+        "telephone": "05 57 17 08 10",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.744044,
           44.89891
         ]
@@ -5285,7 +6085,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "26 rue Aurel Chazeau",
@@ -5316,7 +6117,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "8 rue de Calavet",
@@ -5330,6 +6132,69 @@
         ],
         "date_ajout": "2026-11-27",
         "source": "import bibliotheques-numeriques-gironde.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.993068,
+          44.878824
+        ]
+      },
+      "properties": {
+        "id": "ludobibliotheque-municipale-du-temple-le-temple",
+        "nom": "Ludobibliothèque municipale du Temple",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "18 route du Porge",
+        "code_postal": "33680",
+        "commune": "Le Temple",
+        "site": "https://www.bibliotheques-medullienne.fr",
+        "email": "ludobibliotheque@mairie-le-temple.fr",
+        "telephone": "05 57 05 15 64",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.145382,
+          44.790491
+        ]
+      },
+      "properties": {
+        "id": "maison-chasseloup-bibliotheque-de-lege-cap-ferret-lege-cap-f",
+        "nom": "Maison Chasseloup, bibliothèque de Lège-Cap-Ferret",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "78 avenue de la mairie",
+        "code_postal": "33950",
+        "commune": "Lège-Cap-Ferret",
+        "site": "https://www.mediatheque.legecapferret.fr",
+        "telephone": "05 56 60 81 78",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
       }
     },
     {
@@ -5487,7 +6352,8 @@
         ],
         "services_bibliotheque": [
           "Fabrication (fablab, espace de fabrication numérique)",
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025). Dispose d’un fablab (espace de fabrication numérique).",
         "adresse": "4 rue du Docteur Castéra",
@@ -5518,7 +6384,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "1 allée Peixotto",
@@ -5549,7 +6416,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : accès à internet et au matériel, matériel informatique à prix solidaire, aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
         "adresse": "74 Rue Etienne Sabatié",
@@ -5581,6 +6449,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
           "Inclusion numérique (lieu référencé sur la cartographie nationale)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
@@ -5613,7 +6482,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "parc du Broustic",
@@ -5645,7 +6515,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : compréhension du monde numérique, maîtrise des outils du quotidien.",
         "adresse": "Rue du Temple",
@@ -5674,7 +6545,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "46 Bis rue Jean-Jacques Rousseau",
@@ -5705,7 +6576,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "7 avenue de Blanzac",
@@ -5737,7 +6609,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Médiathèque municipale qui propose une médiation numérique régulière.",
         "adresse": "5 rue du Petit Village",
@@ -5769,7 +6641,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
         "adresse": "Rue du 8 Mai 1945",
@@ -5789,6 +6662,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.402665,
+          44.877479
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-beychac-et-caillau-beychac-et-caillau",
+        "nom": "Médiathèque de Beychac-et-Caillau",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "Le Bourg",
+        "code_postal": "33750",
+        "commune": "Beychac-et-Caillau",
+        "site": "https://www.ombel.fr",
+        "email": "mediatheque@beychac-cailleau.fr",
+        "telephone": "05 56 72 47 12",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.661666,
+          45.129336
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-blaye-blaye",
+        "nom": "Médiathèque de Blaye",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "27 cours de la République",
+        "code_postal": "33390",
+        "commune": "Blaye",
+        "site": "https://blaye-pom.c3rb.org/",
+        "email": "biblio@blaye.fr",
+        "telephone": "05 57 42 23 58",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.184377,
           44.826644
         ]
@@ -5800,7 +6738,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
         "adresse": "Rue du Fort Bayard",
@@ -5830,6 +6769,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
           "Inclusion numérique (lieu référencé sur la cartographie nationale)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
@@ -5851,6 +6791,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.509206,
+          44.895462
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-carbon-blanc-carbon-blanc",
+        "nom": "Médiathèque de Carbon-Blanc",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "17 avenue Vignau Anglade",
+        "code_postal": "33560",
+        "commune": "Carbon-Blanc",
+        "site": "https://poleculturelfavols.carbon-blanc.fr/",
+        "email": "mediatheque@carbon-blanc.fr",
+        "telephone": "05 57 77 68 86",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.045254,
+          44.853231
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-castillon-la-bataille-castillon-la-bataille",
+        "nom": "Médiathèque de Castillon-la-Bataille",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "4 esplanade Marcel Jouanno",
+        "code_postal": "33350",
+        "commune": "Castillon-la-Bataille",
+        "site": "https://www.castillonlabataille.fr/la-mediatheque-municipa",
+        "email": "mediatheque@castillonlabataille.fr",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.685533,
           44.741994
         ]
@@ -5862,7 +6867,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Médiathèque municipale qui propose une médiation numérique régulière.",
         "adresse": "Place du Souvenir",
@@ -5893,7 +6898,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Médiathèque municipale qui propose une médiation numérique régulière.",
         "adresse": "15 avenue de la Libération",
@@ -5924,6 +6929,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
           "Inclusion numérique (lieu référencé sur la cartographie nationale)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
@@ -5972,6 +6978,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.534959,
+          44.95255
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-saint-louis-de-montferrand-saint-louis-de-mon",
+        "nom": "Médiathèque de Saint-Louis-de-Montferrand",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "3 place de la Mairie",
+        "code_postal": "33440",
+        "commune": "Saint-Louis-de-Montferrand",
+        "site": "https://stlouisdemontferrand.bibenligne.fr/",
+        "telephone": "05 56 87 99 52",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.001032,
           45.01611
         ]
@@ -5983,7 +7021,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "4 avenue Georges Clémenceau",
@@ -6015,7 +7053,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "10 avenue Général de Gaulle",
@@ -6036,6 +7075,102 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.2139,
+          44.841862
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-sainte-foy-la-grande-sainte-foy-la-grande",
+        "nom": "Médiathèque de Sainte-Foy-la-Grande",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "8 rue Jean-Louis Faure",
+        "code_postal": "33220",
+        "commune": "Sainte-Foy-la-Grande",
+        "site": "https://stefoy.bibenligne.fr/",
+        "email": "mediatheque@saintefoylagrande.fr",
+        "telephone": "05 57 46 29 70",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.955941,
+          44.971572
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-sainte-helene-sainte-helene",
+        "nom": "Médiathèque de Sainte-Hélène",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "esplanade du Temps libre",
+        "code_postal": "33480",
+        "commune": "Sainte-Hélène",
+        "site": "https://www.bibliotheques-medullienne.fr/index",
+        "email": "mediatheque@saintehelene.fr",
+        "telephone": "05 56 58 05 56",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.591319,
+          44.792353
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-thouars-talence",
+        "nom": "Médiathèque de Thouars",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "221 avenue de Thouars",
+        "code_postal": "33400",
+        "commune": "Talence",
+        "site": "https://mediatheques.talence.fr",
+        "telephone": "05 56 84 64 21",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.464725,
           44.846127
         ]
@@ -6047,7 +7182,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : accès à internet et au matériel, maîtrise des outils du quotidien.",
         "adresse": "Le Bourg",
@@ -6068,6 +7204,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.061826,
+          45.356718
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-de-vendays-montalivet-vendays-montalivet",
+        "nom": "Médiathèque de Vendays-Montalivet",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "11 place de la Mairie",
+        "code_postal": "33930",
+        "commune": "Vendays-Montalivet",
+        "site": "https://www.vendays-montalivet.fr/loisirs/mediatheque/",
+        "email": "mediatheque@vendays-montalivet.fr",
+        "telephone": "05 56 73 18 48",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.526151,
           44.872732
         ]
@@ -6079,7 +7247,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "route de Bordeaux",
@@ -6099,6 +7268,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.676514,
+          44.953759
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-du-pian-medoc-le-pian-medoc",
+        "nom": "Médiathèque du Pian-Médoc",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "349 allée Grammont",
+        "code_postal": "33290",
+        "commune": "Le Pian-Médoc",
+        "site": "https://lepian.bibenligne.fr/",
+        "email": "mediatheque@mairie-pianmedoc.fr",
+        "telephone": "05 56 35 17 74",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.497168,
           44.858174
         ]
@@ -6110,8 +7312,9 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière",
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique. Actions de médiation numérique régulières (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "72 Avenue de l'Eglise Romane",
@@ -6132,6 +7335,38 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.044085,
+          44.591815
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-intercommunale-de-la-reole-la-reole",
+        "nom": "Médiathèque intercommunale de La Réole",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "1 bis esplanade Charles de Gaulle",
+        "code_postal": "33190",
+        "commune": "La Réole",
+        "site": "https://mediatheques.reolaisensudgironde.fr/la-reole",
+        "email": "bibliotheque.lareole@reolaisensudgironde.fr",
+        "telephone": "05 56 71 92 98",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import reste.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.358722,
           44.649511
         ]
@@ -6144,7 +7379,8 @@
         ],
         "services_bibliotheque": [
           "Fabrication (fablab, espace de fabrication numérique)",
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025). Dispose d’un fablab (espace de fabrication numérique).",
         "adresse": "12 rue du Maréchal Leclerc de Hauteclocque",
@@ -6165,6 +7401,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.075384,
+          44.743719
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-intercommunale-du-pays-foyen-pellegrue-pellegrue",
+        "nom": "Médiathèque intercommunale du Pays foyen (Pellegrue)",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "10 place du 8 Mai 1945",
+        "code_postal": "33790",
+        "commune": "Pellegrue",
+        "site": "https://www.paysfoyen.fr/page/211-la-mediatheque-intercommunale",
+        "email": "mediatheque-pellegrue@paysfoyen.fr",
+        "telephone": "05 56 61 89 51",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.090906,
+          44.583277
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-intercommunale-jean-pauly-gironde-sur-dropt",
+        "nom": "Médiathèque intercommunale Jean Pauly",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "165 rue André Dupuy Chauvin",
+        "code_postal": "33190",
+        "commune": "Gironde-sur-Dropt",
+        "site": "https://mediatheques.reolaisensudgironde.fr/gironde-sur-dr",
+        "email": "bibliotheque.gironde@reolaisensudgironde.fr",
+        "telephone": "05 56 61 18 73",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.642405,
           44.800113
         ]
@@ -6177,7 +7477,8 @@
         ],
         "services_bibliotheque": [
           "Fabrication (fablab, espace de fabrication numérique)",
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025). Dispose d’un fablab (espace de fabrication numérique).",
         "adresse": "21 rue de Camponac",
@@ -6208,7 +7509,9 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
         "adresse": "Rue de l'Eglise",
@@ -6238,8 +7541,9 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière",
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique. Actions de médiation numérique régulières (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "32 Route de Léognan",
@@ -6270,8 +7574,9 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière",
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : accès à internet et au matériel, aide aux démarches administratives, loisirs et créations numériques, maîtrise des outils du quotidien. Actions de médiation numérique régulières (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "15 Place de la République",
@@ -6363,6 +7668,7 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
           "Inclusion numérique (lieu référencé sur la cartographie nationale)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
@@ -6392,7 +7698,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "37 avenue des Pyrénées",
@@ -6424,7 +7731,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "17 esplanade Saint Sauveur",
@@ -6456,7 +7764,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "place de la République",
@@ -6487,7 +7796,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique qui propose des actions de médiation numérique tout au long de l’année (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "7 rue Colette Besson",
@@ -6507,6 +7817,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.313146,
+          44.821734
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-michel-bardeau-baron",
+        "nom": "Médiathèque Michel Bardeau",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an).",
+        "adresse": "16 le Bourg",
+        "code_postal": "33750",
+        "commune": "Baron",
+        "site": "https://passlecture-cc.bibenligne.fr",
+        "telephone": "05 57 24 11 57",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.64688,
           44.842184
         ]
@@ -6518,8 +7859,9 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Médiation numérique régulière",
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Médiation numérique régulière (10 actions ou plus par an)",
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique. Actions de médiation numérique régulières (au moins une dizaine par an selon le rapport annuel d’activité 2025).",
         "adresse": "Place Charles de Gaulle",
@@ -6539,6 +7881,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.54323,
+          44.713538
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-municipale-claude-rouzier-toussain-martillac",
+        "nom": "Médiathèque municipale Claude Rouzier-Toussain",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des consoles de jeux vidéo à disposition du public.",
+        "adresse": "place Marcel Vayssière",
+        "code_postal": "33650",
+        "commune": "Martillac",
+        "site": "https://www.biblio-simone.fr/",
+        "email": "bibliotheque@mairie-martillac.fr",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.474126,
+          44.904893
+        ]
+      },
+      "properties": {
+        "id": "mediatheque-municipale-de-sainte-eulalie-sainte-eulalie",
+        "nom": "Médiathèque municipale de Sainte-Eulalie",
+        "etiquettes": [
+          "bibliotheque"
+        ],
+        "services_bibliotheque": [
+          "Médiation numérique ponctuelle (1 à 9 actions par an)",
+          "Jeux vidéo (consoles à disposition du public)"
+        ],
+        "description": "Bibliothèque publique qui propose des actions de médiation numérique ponctuelles (moins de 10 par an) et des consoles de jeux vidéo à disposition du public.",
+        "adresse": "14 rue Georges Portmann",
+        "code_postal": "33560",
+        "commune": "Sainte-Eulalie",
+        "site": "https://www.ombel.fr/",
+        "email": "mediatheque@mairie-ste-eulalie.fr",
+        "telephone": "05 57 34 01 41",
+        "public": [
+          "Tout public"
+        ],
+        "date_ajout": "2026-12-01",
+        "source": "import nouvelles.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.425405,
           44.915425
         ]
@@ -6550,7 +7956,8 @@
           "bibliotheque"
         ],
         "services_bibliotheque": [
-          "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+          "Inclusion numérique (lieu référencé sur la cartographie nationale)",
+          "Jeux vidéo (consoles à disposition du public)"
         ],
         "description": "Bibliothèque publique référencée sur la cartographie nationale des lieux d’inclusion numérique : aide aux démarches administratives, compréhension du monde numérique, insertion professionnelle, loisirs et créations numériques, maîtrise des outils du quotidien, parentalité numérique, usages sécurisés du numérique.",
         "adresse": "32 Chemin de Nice",
