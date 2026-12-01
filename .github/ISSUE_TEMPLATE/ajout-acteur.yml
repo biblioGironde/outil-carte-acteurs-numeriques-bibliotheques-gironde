@@ -63,11 +63,13 @@ body:
     id: services_bibliotheque
     attributes:
       label: "Activités numériques de la bibliothèque (étiquette Bibliothèque numérique uniquement)"
-      description: "Médiation régulière : au moins une dizaine d’ateliers par an. Inclusion numérique : lieu référencé sur la cartographie nationale des lieux d’inclusion numérique."
+      description: "Seuil de 10 actions de médiation numérique par an : 10 ou plus = régulière, 1 à 9 = ponctuelle. Inclusion numérique : lieu référencé sur la cartographie nationale des lieux d’inclusion numérique. Jeux vidéo : consoles à disposition du public."
       options:
         - label: "Fabrication (fablab, espace de fabrication numérique)"
-        - label: "Médiation numérique régulière"
+        - label: "Médiation numérique régulière (10 actions ou plus par an)"
+        - label: "Médiation numérique ponctuelle (1 à 9 actions par an)"
         - label: "Inclusion numérique (lieu référencé sur la cartographie nationale)"
+        - label: "Jeux vidéo (consoles à disposition du public)"
   - type: textarea
     id: description
     attributes:

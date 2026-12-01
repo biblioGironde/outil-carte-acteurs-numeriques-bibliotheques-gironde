@@ -96,7 +96,7 @@ test('domaine ou activité musicale sans étiquette Musique et MAO : refusé', a
 });
 
 test('service de bibliothèque sans étiquette Bibliothèque numérique : refusé', async () => {
-  await assert.rejects(ajouter(collectionVide(), { ...ajoutValide, services_bibliotheque: ['Médiation numérique régulière'] }), /Bibliothèque numérique/);
+  await assert.rejects(ajouter(collectionVide(), { ...ajoutValide, services_bibliotheque: ['Médiation numérique régulière (10 actions ou plus par an)'] }), /Bibliothèque numérique/);
   const { collection } = await ajouter(collectionVide(), {
     ...ajoutValide, etiquettes: ['Bibliothèque numérique (bibliothèques et médiathèques)'], services_bibliotheque: ['Fabrication (fablab, espace de fabrication numérique)'],
   });
