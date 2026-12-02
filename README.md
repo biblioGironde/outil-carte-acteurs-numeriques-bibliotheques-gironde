@@ -228,7 +228,7 @@ et entreprises, dans le registre officiel. Aucune donnée personnelle n'est repr
 | Inclusion numérique | [Cartographie nationale des lieux d'inclusion numérique](https://cartographie.societenumerique.gouv.fr) ; [MedNum Gironde](https://mednum.gironde.fr), cartographie départementale de la médiation numérique |
 | Fablabs et tiers-lieux | Cartographie de la [Coopérative Tiers-Lieux](https://ctl.gogocarto.fr) ; sites des structures et des collectivités |
 | Éducation aux médias et à l'information | [CLEMI de l'académie de Bordeaux](https://www.ac-bordeaux.fr/clemi-education-aux-medias-122263), [Club de la presse de Bordeaux](https://www.club-presse-bordeaux.fr), sites des associations |
-| Promeneurs du Net et parentalité numérique | Réseau des [Promeneurs du Net](https://www.promeneursdunet.fr) animé par la CAF de la Gironde ; [annuaire PDNP](https://guidepdnp.my.canva.site/annuairedespdnp) ; sites des structures |
+| Promeneurs du Net et parentalité numérique | Réseau des [Promeneurs du Net](https://www.promeneursdunet.fr) animé par la CAF de la Gironde ; [annuaire des Promeneurs du Net Parentalité (PDNP)](https://guidepdnp.my.canva.site/annuairedespdnp) ; sites des structures |
 | Musique et MAO | Annuaire des adhérents du [RIM](https://le-rim.org) (Réseau des indépendants de la musique, Nouvelle-Aquitaine) ; écoles de musique et conservatoires ; [IDDAC](https://iddac.net) |
 | Micro-Folies | Réseau national des [Micro-Folies](https://www.culture.gouv.fr/actualites/Un-nouvel-elan-pour-les-Micro-Folies) (La Villette, ministère de la Culture) et sites des collectivités porteuses |
 | Jeu vidéo | Sites des associations et des festivals, agendas des collectivités |
