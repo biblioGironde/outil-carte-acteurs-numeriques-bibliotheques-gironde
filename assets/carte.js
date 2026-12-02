@@ -30,6 +30,12 @@
   el('lien-ajout').href = urlFormulaire('ajout-acteur.yml');
   el('lien-depot').href = urlDepot;
 
+  // Fenêtre « Sources » (pied de page)
+  const fenetreSources = el('fenetre-sources');
+  el('ouvrir-sources').addEventListener('click', () => fenetreSources.showModal());
+  el('fermer-sources').addEventListener('click', () => fenetreSources.close());
+  fenetreSources.addEventListener('click', (e) => { if (e.target === fenetreSources) fenetreSources.close(); });
+
   // ---------- Utilitaires ----------
   const echapper = (s) => String(s ?? '').replace(/[&<>"']/g, (c) =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
