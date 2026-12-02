@@ -50,11 +50,49 @@
 
     <footer class="pied">
       <a id="lien-ajout" class="bouton-secondaire" href="#">Proposer un acteur</a>
-      <p>Données sous <a href="https://www.etalab.gouv.fr/licence-ouverte-open-licence/">Licence Ouverte 2.0</a> · code sous licence AGPL-3.0 · <a id="lien-depot" href="#">dépôt GitHub</a></p>
+      <p>Données sous <a href="https://www.etalab.gouv.fr/licence-ouverte-open-licence/">Licence Ouverte 2.0</a> · code sous licence AGPL-3.0 · <button type="button" id="ouvrir-sources" class="lien-pied" aria-haspopup="dialog">Sources</button></p>
     </footer>
   </aside>
 
   <main class="carte" id="carte" aria-label="Carte de la Gironde"></main>
+
+  <dialog id="fenetre-sources" class="fenetre-sources" aria-labelledby="titre-sources">
+    <div class="fenetre-entete">
+      <h2 id="titre-sources">Sources des données</h2>
+      <button type="button" class="fermer" id="fermer-sources" aria-label="Fermer">×</button>
+    </div>
+    <div class="fenetre-corps">
+      <p>Les fiches ont été constituées à partir des sources ci-dessous, puis vérifiées sur le site de chaque structure et, pour les associations et entreprises, dans le registre officiel. Aucune donnée personnelle n’est reprise : contacts génériques uniquement.</p>
+
+      <h3>Bibliothèques (filtre « Bibliothèque numérique »)</h3>
+      <ul>
+        <li><a href="https://cartographie.societenumerique.gouv.fr">Cartographie nationale des lieux d’inclusion numérique</a> (ANCT, programme Société numérique ; données ouvertes sur <a href="https://www.data.gouv.fr">data.gouv.fr</a>) : activité « Inclusion numérique ».</li>
+        <li>Enquête annuelle sur l’activité des bibliothèques 2025, plateforme <a href="https://neoscrib.culture.gouv.fr">Neoscrib</a> (ministère de la Culture) : fablab, médiation numérique (régulière : 10 actions ou plus par an ; ponctuelle : 1 à 9), consoles de jeux vidéo, adresses et contacts.</li>
+        <li>Inscriptions à la Quinzaine du numérique 2027 (biblio.gironde) : nom de la bibliothèque et commune uniquement.</li>
+        <li>Signalements de biblio.gironde : activités connues mais absentes de l’enquête.</li>
+      </ul>
+
+      <h3>Autres acteurs</h3>
+      <ul>
+        <li><b>Inclusion numérique</b> : <a href="https://cartographie.societenumerique.gouv.fr">cartographie nationale</a> ; <a href="https://mednum.gironde.fr">MedNum Gironde</a>, cartographie départementale de la médiation numérique.</li>
+        <li><b>Fablabs et tiers-lieux</b> : cartographie de la <a href="https://ctl.gogocarto.fr">Coopérative Tiers-Lieux</a> ; sites des structures et des collectivités.</li>
+        <li><b>Éducation aux médias et à l’information</b> : <a href="https://www.ac-bordeaux.fr/clemi-education-aux-medias-122263">CLEMI de l’académie de Bordeaux</a>, <a href="https://www.club-presse-bordeaux.fr">Club de la presse de Bordeaux</a>, sites des associations.</li>
+        <li><b>Promeneurs du Net et parentalité numérique</b> : réseau des <a href="https://www.promeneursdunet.fr">Promeneurs du Net</a> animé par la CAF de la Gironde ; <a href="https://guidepdnp.my.canva.site/annuairedespdnp">annuaire des Promeneurs du Net Parentalité (PDNP)</a>.</li>
+        <li><b>Musique et MAO</b> : annuaire des adhérents du <a href="https://le-rim.org">RIM</a> (Réseau des indépendants de la musique, Nouvelle-Aquitaine) ; écoles de musique et conservatoires ; <a href="https://iddac.net">IDDAC</a>.</li>
+        <li><b>Micro-Folies</b> : réseau national des <a href="https://www.culture.gouv.fr/actualites/Un-nouvel-elan-pour-les-Micro-Folies">Micro-Folies</a> (La Villette, ministère de la Culture) et sites des collectivités porteuses.</li>
+        <li><b>Jeu vidéo, numérique responsable, logiciel libre, réparation, radios associatives</b> : sites des associations et des festivals, agendas des collectivités, <a href="https://www.jeveuxaider.gouv.fr">JeVeuxAider.gouv.fr</a>.</li>
+      </ul>
+
+      <h3>Données sur les communes (calques)</h3>
+      <p>INSEE : populations légales, recensements 2022 et 2023, Filosofi 2023 (revenus), grille communale de densité 2025, base permanente des équipements 2025. Contours : API Découpage administratif (geo.api.gouv.fr, IGN Admin Express).</p>
+
+      <h3>Services utilisés</h3>
+      <p>Fond de carte © contributeurs OpenStreetMap, bibliothèque Leaflet ; géolocalisation : Géoplateforme (IGN) ; vérification des structures : <a href="https://annuaire-entreprises.data.gouv.fr">Annuaire des entreprises</a>.</p>
+
+      <h3>Licences et code source</h3>
+      <p>Données sous <a href="https://www.etalab.gouv.fr/licence-ouverte-open-licence/">Licence Ouverte 2.0</a> : réutilisation libre en citant « Acteurs du numérique culturel et citoyen en Gironde — biblio.gironde ». Code sous licence AGPL-3.0, disponible sur le <a id="lien-depot" href="#">dépôt GitHub</a>.</p>
+    </div>
+  </dialog>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script src="assets/carte.js"></script>
