@@ -354,6 +354,12 @@
   // Participants à la Quinzaine du numérique : la pastille est partagée avec une moitié jaune.
   const JAUNE_QUINZAINE = '#FACC15';
   const estQuinzaine = (p) => (p.services_bibliotheque || []).some((l) => services.find((x) => x.libelle === l)?.id === 'quinzaine2027');
+  /** Bibliothèque connue seulement par son inscription à la Quinzaine (ni autre étiquette, ni autre activité) : pastille toute jaune. */
+  const seulementQuinzaine = (p) => estQuinzaine(p) && (p.services_bibliotheque || []).length === 1
+    && (p.etiquettes || []).every((e) => e === 'bibliotheque');
+  const marqueActeur = (p) => (seulementQuinzaine(p)
+    ? `<span class="marque" style="--fond-marque:${JAUNE_QUINZAINE}" aria-hidden="true"></span>`
+    : htmlMarque(p.etiquettes || [], estQuinzaine(p)));
 
   function fondMarque(ids, quinzaine = false) {
     const couleurs = ids.map((id) => parId.get(id)?.couleur).filter(Boolean);
@@ -506,7 +512,7 @@
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'item' + (a === actif ? ' actif' : '');
-      b.innerHTML = `${htmlMarque(a.properties.etiquettes || [], estQuinzaine(a.properties))}<strong>${echapper(a.properties.nom)}</strong>
+      b.innerHTML = `${marqueActeur(a.properties)}<strong>${echapper(a.properties.nom)}</strong>
         <span class="meta">${echapper(a.properties.commune)}${a.properties.reseaux?.length ? ' · ' + echapper(a.properties.reseaux[0]) : ''}</span>`;
       b.addEventListener('click', () => ouvrir(a, true));
       a.bouton = b;
@@ -589,7 +595,7 @@
         title: a.properties.nom,
         alt: a.properties.nom,
         riseOnHover: true,
-        icon: L.divIcon({ className: 'marqueur', html: htmlMarque(a.properties.etiquettes || [], estQuinzaine(a.properties)), iconSize: [18, 18], iconAnchor: [9, 9], popupAnchor: [0, -10] }),
+        icon: L.divIcon({ className: 'marqueur', html: marqueActeur(a.properties), iconSize: [18, 18], iconAnchor: [9, 9], popupAnchor: [0, -10] }),
       }).bindPopup(() => htmlFiche(a), { maxWidth: 340, autoPanPadding: [24, 24] });
       a.marqueur.on('click', () => ouvrir(a, false));
       a.marqueur.on('popupclose', () => a.marqueur.getElement()?.classList.remove('marqueur-actif'));

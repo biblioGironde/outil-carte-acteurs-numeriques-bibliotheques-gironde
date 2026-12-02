@@ -89,7 +89,7 @@ les activités musicales aussi (`label`, `diffusion`, `studio`… voir `docs/con
 de l'annuaire du RIM (« Booking / tour », « Cafés-culture »…). Les activités de bibliothèque : `fabrication` (fablab), `mediation`
 (médiation numérique régulière : 10 actions ou plus par an), `ponctuelle` (médiation numérique ponctuelle : 1 à 9 actions par an),
 `inclusion` (lieu référencé sur la cartographie nationale des lieux d'inclusion numérique), `jeuxvideo` (consoles à disposition du public)
-et `quinzaine2027` (bibliothèque participant à la Quinzaine du numérique 2027 : sa pastille est à moitié jaune sur la carte).
+et `quinzaine2027` (bibliothèque participant à la Quinzaine du numérique 2027 : sa pastille est à moitié jaune sur la carte, ou toute jaune si la bibliothèque n'est connue que par cette inscription).
 Séparateur `;` ou `,`, encodage UTF-8 ou celui d'Excel : les deux sont reconnus.
 Un SIRET, un RNA, un courriel ou un site mal formé est ignoré sans bloquer la ligne.
 
