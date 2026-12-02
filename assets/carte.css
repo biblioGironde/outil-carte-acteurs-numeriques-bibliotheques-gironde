@@ -83,6 +83,11 @@ a { color: var(--accent); }
 .sous-filtres-bibliotheque { background: color-mix(in srgb, #0f766e 7%, white); border-color: color-mix(in srgb, #0f766e 20%, white); }
 .sous-filtres-bibliotheque .choix { color: #115e59; }
 .fiche .activites.services span { border-color: color-mix(in srgb, #0f766e 35%, white); color: #115e59; }
+.fiche .activites.services span.quinzaine { background: #FEF3C7; border-color: #E9C46A; color: #78590A; }
+.legende-quinzaine { display: flex; align-items: center; gap: .45rem; margin: .55rem 0 0; font-size: .75rem; color: var(--encre-douce); }
+.legende-quinzaine[hidden] { display: none; }
+.legende-quinzaine .marque { width: 14px; height: 14px; border-width: 2px; flex: none; }
+.marque-quinzaine { --fond-marque: linear-gradient(90deg, #475569 50%, #FACC15 50%); }
 .lien-discret {
   margin-top: .5rem; font: inherit; font-size: .8rem; background: none; border: 0; padding: 0;
   color: var(--accent); text-decoration: underline; cursor: pointer;

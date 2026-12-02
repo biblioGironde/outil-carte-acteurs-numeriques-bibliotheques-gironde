@@ -88,7 +88,8 @@ Colonnes `etiquettes`, `activites_musique`, `services_bibliotheque` et `public` 
 les activités musicales aussi (`label`, `diffusion`, `studio`… voir `docs/consigne-ia.md`), ainsi que le vocabulaire
 de l'annuaire du RIM (« Booking / tour », « Cafés-culture »…). Les activités de bibliothèque : `fabrication` (fablab), `mediation`
 (médiation numérique régulière : 10 actions ou plus par an), `ponctuelle` (médiation numérique ponctuelle : 1 à 9 actions par an),
-`inclusion` (lieu référencé sur la cartographie nationale des lieux d'inclusion numérique) et `jeuxvideo` (consoles à disposition du public).
+`inclusion` (lieu référencé sur la cartographie nationale des lieux d'inclusion numérique), `jeuxvideo` (consoles à disposition du public)
+et `quinzaine2027` (bibliothèque participant à la Quinzaine du numérique 2027 : sa pastille est à moitié jaune sur la carte).
 Séparateur `;` ou `,`, encodage UTF-8 ou celui d'Excel : les deux sont reconnus.
 Un SIRET, un RNA, un courriel ou un site mal formé est ignoré sans bloquer la ligne.
 

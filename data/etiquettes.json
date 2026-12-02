@@ -161,6 +161,11 @@
       "id": "jeuxvideo",
       "libelle": "Jeux vidéo (consoles à disposition du public)",
       "court": "Jeux vidéo"
+    },
+    {
+      "id": "quinzaine2027",
+      "libelle": "Quinzaine du numérique 2027 (bibliothèque participante)",
+      "court": "Quinzaine du numérique 2027"
     }
   ],
   "publics": [

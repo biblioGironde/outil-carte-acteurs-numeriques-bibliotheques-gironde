@@ -43,7 +43,8 @@ Règles à respecter strictement :
    `mediation` (médiation numérique régulière : 10 actions ou plus par an, ateliers ou accompagnements),
    `ponctuelle` (médiation numérique ponctuelle : 1 à 9 actions par an ; le seuil de 10 par an sépare ponctuel et régulier),
    `inclusion` (lieu référencé sur la cartographie nationale des lieux d'inclusion numérique, cartographie.societenumerique.gouv.fr),
-   `jeuxvideo` (consoles de jeux vidéo à disposition du public).
+   `jeuxvideo` (consoles de jeux vidéo à disposition du public),
+   `quinzaine2027` (bibliothèque inscrite à la Quinzaine du numérique 2027).
 6. `public` : un ou plusieurs parmi `Jeunesse`, `Familles`, `Tout public`, `Seniors`, `Professionnels`,
    séparés par `|`.
 7. `description` : 1 à 3 phrases rédigées par toi (pas de copier-coller), 500 caractères maximum :

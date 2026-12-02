@@ -351,15 +351,26 @@
     history.replaceState(null, '', qs ? `?${qs}${location.hash}` : location.pathname + location.hash);
   }
 
-  function fondMarque(ids) {
+  // Participants à la Quinzaine du numérique : la pastille est partagée avec une moitié jaune.
+  const JAUNE_QUINZAINE = '#FACC15';
+  const estQuinzaine = (p) => (p.services_bibliotheque || []).some((l) => services.find((x) => x.libelle === l)?.id === 'quinzaine2027');
+
+  function fondMarque(ids, quinzaine = false) {
     const couleurs = ids.map((id) => parId.get(id)?.couleur).filter(Boolean);
+    if (quinzaine) {
+      const base = couleurs.length ? fondMarque(ids) : '#475569';
+      // moitié gauche : couleur(s) de l'étiquette ; moitié droite : jaune
+      return couleurs.length <= 1
+        ? `linear-gradient(90deg, ${base} 50%, ${JAUNE_QUINZAINE} 50%)`
+        : `conic-gradient(${couleurs.map((c, i) => `${c} ${i * 180 / couleurs.length}deg ${(i + 1) * 180 / couleurs.length}deg`).join(', ')}, ${JAUNE_QUINZAINE} 180deg 360deg)`;
+    }
     if (couleurs.length <= 1) return couleurs[0] || '#475569';
     const pas = 360 / couleurs.length;
     return `conic-gradient(${couleurs.map((c, i) => `${c} ${i * pas}deg ${(i + 1) * pas}deg`).join(', ')})`;
   }
 
-  function htmlMarque(ids) {
-    return `<span class="marque" style="--fond-marque:${echapper(fondMarque(ids))}" aria-hidden="true"></span>`;
+  function htmlMarque(ids, quinzaine = false) {
+    return `<span class="marque" style="--fond-marque:${echapper(fondMarque(ids, quinzaine))}" aria-hidden="true"></span>`;
   }
 
   function htmlFiche(a) {
@@ -386,7 +397,7 @@
       <h2>${echapper(p.nom)}</h2>
       <div class="etiquettes">${tags}</div>
       ${p.activites_musique?.length ? `<div class="activites">${p.activites_musique.map((l) => `<span>${echapper(activites.find((x) => x.libelle === l)?.court || l)}</span>`).join('')}</div>` : ''}
-      ${p.services_bibliotheque?.length ? `<div class="activites services">${p.services_bibliotheque.map((l) => `<span>${echapper(services.find((x) => x.libelle === l)?.court || l)}</span>`).join('')}</div>` : ''}
+      ${p.services_bibliotheque?.length ? `<div class="activites services">${p.services_bibliotheque.map((l) => { const x = services.find((y) => y.libelle === l); return `<span${x?.id === 'quinzaine2027' ? ' class="quinzaine"' : ''}>${echapper(x?.court || l)}</span>`; }).join('')}</div>` : ''}
       ${p.description ? `<p>${echapper(p.description)}</p>` : ''}
       <dl>${lignes}</dl>
       ${contacts ? `<div class="contacts">${contacts}</div>` : ''}
@@ -495,7 +506,7 @@
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'item' + (a === actif ? ' actif' : '');
-      b.innerHTML = `${htmlMarque(a.properties.etiquettes || [])}<strong>${echapper(a.properties.nom)}</strong>
+      b.innerHTML = `${htmlMarque(a.properties.etiquettes || [], estQuinzaine(a.properties))}<strong>${echapper(a.properties.nom)}</strong>
         <span class="meta">${echapper(a.properties.commune)}${a.properties.reseaux?.length ? ' · ' + echapper(a.properties.reseaux[0]) : ''}</span>`;
       b.addEventListener('click', () => ouvrir(a, true));
       a.bouton = b;
@@ -578,12 +589,13 @@
         title: a.properties.nom,
         alt: a.properties.nom,
         riseOnHover: true,
-        icon: L.divIcon({ className: 'marqueur', html: htmlMarque(a.properties.etiquettes || []), iconSize: [18, 18], iconAnchor: [9, 9], popupAnchor: [0, -10] }),
+        icon: L.divIcon({ className: 'marqueur', html: htmlMarque(a.properties.etiquettes || [], estQuinzaine(a.properties)), iconSize: [18, 18], iconAnchor: [9, 9], popupAnchor: [0, -10] }),
       }).bindPopup(() => htmlFiche(a), { maxWidth: 340, autoPanPadding: [24, 24] });
       a.marqueur.on('click', () => ouvrir(a, false));
       a.marqueur.on('popupclose', () => a.marqueur.getElement()?.classList.remove('marqueur-actif'));
     }
 
+    el('legende-quinzaine').hidden = !acteurs.some((a) => estQuinzaine(a.properties));
     lireUrl();
     dessinerFiltres();
     actualiser();

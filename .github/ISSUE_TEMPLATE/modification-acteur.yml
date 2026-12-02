@@ -93,6 +93,7 @@ body:
         - label: "Médiation numérique ponctuelle (1 à 9 actions par an)"
         - label: "Inclusion numérique (lieu référencé sur la cartographie nationale)"
         - label: "Jeux vidéo (consoles à disposition du public)"
+        - label: "Quinzaine du numérique 2027 (bibliothèque participante)"
   - type: textarea
     id: description
     attributes:
