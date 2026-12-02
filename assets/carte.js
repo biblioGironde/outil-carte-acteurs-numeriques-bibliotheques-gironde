@@ -411,6 +411,7 @@
       ${p.activites_musique?.length ? `<div class="activites">${p.activites_musique.map((l) => `<span>${echapper(activites.find((x) => x.libelle === l)?.court || l)}</span>`).join('')}</div>` : ''}
       ${p.services_bibliotheque?.length ? `<div class="activites services">${p.services_bibliotheque.map((l) => { const x = services.find((y) => y.libelle === l); return `<span${x?.id === 'quinzaine2027' ? ' class="quinzaine"' : ''}>${echapper(x?.court || l)}</span>`; }).join('')}</div>` : ''}
       ${p.description ? `<p>${echapper(p.description)}</p>` : ''}
+      ${seulementQuinzaine(p) ? '<p class="note-quinzaine">Participer à la Quinzaine du numérique, c’est proposer au moins 2 activités de médiation numérique pendant l’événement.</p>' : ''}
       <dl>${lignes}</dl>
       ${contacts ? `<div class="contacts">${contacts}</div>` : ''}
       <p class="technique">${verif ? `${echapper(verif)} · ` : ''}<code>${echapper(p.id)}</code><br>
