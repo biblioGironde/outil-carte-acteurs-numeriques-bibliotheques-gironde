@@ -206,14 +206,48 @@ python3 -m http.server           # aperçu local sur http://localhost:8000
 Pour un aperçu avec des données fictives : copier `tests/fixtures/exemple.geojson` vers `data/acteurs.geojson`
 (sans le committer).
 
-## Sources et licences
+## Sources des données
+
+Chaque fiche indique sa provenance dans le champ `source` (import CSV, formulaire, saisie). Les fiches ont été
+constituées à partir des sources ci-dessous, puis vérifiées sur le site de chaque structure et, pour les associations
+et entreprises, dans le registre officiel. Aucune donnée personnelle n'est reprise : contacts génériques uniquement.
+
+### Bibliothèques (filtre « Bibliothèque numérique »)
+
+| Source | Ce qui en vient |
+|---|---|
+| [Cartographie nationale des lieux d'inclusion numérique](https://cartographie.societenumerique.gouv.fr) (ANCT, programme Société numérique ; données ouvertes sur [data.gouv.fr](https://www.data.gouv.fr), Licence Ouverte) | Bibliothèques et médiathèques de Gironde référencées comme lieux d'inclusion numérique : activité « Inclusion numérique » |
+| Enquête annuelle sur l'activité des bibliothèques 2025, plateforme [Neoscrib](https://neoscrib.culture.gouv.fr) (ministère de la Culture), données du réseau girondin | Fablab (H804), actions de médiation numérique (H465 à H467 : régulière = 10 actions ou plus par an, ponctuelle = 1 à 9), consoles de jeux vidéo (C121), adresses et contacts des bibliothèques |
+| Inscriptions à la Quinzaine du numérique 2027 (biblio.gironde) | Activité « Quinzaine du numérique 2027 » (nom de la bibliothèque et commune uniquement) |
+| Signalements de biblio.gironde | Activités connues mais absentes de l'enquête (Boma à Saint-Denis-de-Pile, Cestas, Lanton, Saint-Ciers-sur-Gironde) |
+
+### Autres acteurs
+
+| Thème | Sources principales |
+|---|---|
+| Inclusion numérique | [Cartographie nationale des lieux d'inclusion numérique](https://cartographie.societenumerique.gouv.fr) ; [MedNum Gironde](https://mednum.gironde.fr), cartographie départementale de la médiation numérique |
+| Fablabs et tiers-lieux | Cartographie de la [Coopérative Tiers-Lieux](https://ctl.gogocarto.fr) ; sites des structures et des collectivités |
+| Éducation aux médias et à l'information | [CLEMI de l'académie de Bordeaux](https://www.ac-bordeaux.fr/clemi-education-aux-medias-122263), [Club de la presse de Bordeaux](https://www.club-presse-bordeaux.fr), sites des associations |
+| Promeneurs du Net et parentalité numérique | Réseau des [Promeneurs du Net](https://www.promeneursdunet.fr) animé par la CAF de la Gironde ; [annuaire PDNP](https://guidepdnp.my.canva.site/annuairedespdnp) ; sites des structures |
+| Musique et MAO | Annuaire des adhérents du [RIM](https://le-rim.org) (Réseau des indépendants de la musique, Nouvelle-Aquitaine) ; écoles de musique et conservatoires ; [IDDAC](https://iddac.net) |
+| Micro-Folies | Réseau national des [Micro-Folies](https://www.culture.gouv.fr/actualites/Un-nouvel-elan-pour-les-Micro-Folies) (La Villette, ministère de la Culture) et sites des collectivités porteuses |
+| Jeu vidéo | Sites des associations et des festivals, agendas des collectivités |
+| Numérique responsable, logiciel libre, réparation | Sites des associations (ABUL, Aquilenet, Repair Cafés…), [JeVeuxAider.gouv.fr](https://www.jeveuxaider.gouv.fr) |
+| Radios associatives | Sites des radios ; registre officiel pour les structures porteuses |
+
+### Données sur les communes (calques)
+
+INSEE : populations légales, recensements 2022 et 2023, Filosofi 2023, grille communale de densité 2025, base permanente
+des équipements 2025 (détail dans la section « Calque des communes et données INSEE »).
+
+### Services utilisés
 
 - Fond de carte © contributeurs OpenStreetMap ; bibliothèque Leaflet.
 - Géolocalisation : service de géocodage de la Géoplateforme (IGN).
-- Vérification : API Recherche d'entreprises (data.gouv.fr).
+- Vérification des structures : [Annuaire des entreprises](https://annuaire-entreprises.data.gouv.fr) et API Recherche d'entreprises (data.gouv.fr).
 - Limites communales : API Découpage administratif (geo.api.gouv.fr), IGN Admin Express, Licence Ouverte.
 
-### Licences
+## Licences
 
 - **Code** (HTML, CSS, JavaScript, scripts, workflows) : © Département de la Gironde — biblio.gironde,
   sous licence **GNU Affero General Public License v3.0** (AGPL-3.0-or-later), voir [`LICENSE`](LICENSE).
@@ -222,6 +256,4 @@ Pour un aperçu avec des données fictives : copier `tests/fixtures/exemple.geoj
 - **Données** (`data/acteurs.geojson`, `data/etiquettes.json`, `data/communes-gironde.geojson`) : **Licence Ouverte Etalab 2.0**
   (<https://www.etalab.gouv.fr/licence-ouverte-open-licence/>). Réutilisation libre, sous réserve de citer la source :
   « Acteurs du numérique culturel et citoyen en Gironde — biblio.gironde ».
-- **Bibliothèques numériques** : fiches établies à partir de la [cartographie nationale des lieux d'inclusion numérique](https://cartographie.societenumerique.gouv.fr)
-  (données ouvertes sur data.gouv.fr, Licence Ouverte ; activité « Inclusion numérique ») et du rapport annuel d'activité 2025 des bibliothèques (fablab déclaré ;
-  médiation numérique « régulière » = au moins 10 actions dans l'année, tous publics et enfants confondus).
+- Les données reprises de sources ouvertes (cartographie nationale, INSEE) restent sous leur propre licence (Licence Ouverte) ; voir « Sources des données ».
